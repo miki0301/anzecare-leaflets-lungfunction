@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>【安澤健康守護】大口呼吸的純淨防線：陪你一起守護粉紅肺泡，讓體內森林永遠常青</title>
+    <!-- 引入 Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入 Google Fonts (Noto Sans TC) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <!-- 引入 FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- 引入 MathJax 處理 LaTeX 數學及科學符號 -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Noto Sans TC"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            DEFAULT: '#2a5599', // 搭配安澤LOGO的深藍色
+                            light: '#f2faf5', // 柔和溫暖的淡草綠色背景 (象徵肺部純淨與常青森林)
+                            accent: '#059669' // 森林綠/健康調
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #f2faf5; /* 柔和淡草綠色 */
+            background-image: radial-gradient(#bbf7d0 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #2a5599, #059669);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        @media print {
+            body { background: white; }
+            .glass-card { box-shadow: none; border: none; max-width: 100%; margin: 0; padding: 0; }
+            @page { margin: 0.5cm 0.7cm; size: A4 portrait; }
+            .no-print { display: none; }
+            /* 強制列印時內文字體至少 14pt，並縮減空隙以保證 A4 一頁 */
+            p, .print-text-large { font-size: 14pt !important; line-height: 1.4 !important; }
+            h3 { font-size: 15pt !important; }
+            h2 { font-size: 16pt !important; }
+            .text-xs { font-size: 10pt !important; }
+            .print-py-none { padding-top: 0px !important; padding-bottom: 0px !important; }
+            .print-my-small { margin-top: 3px !important; margin-bottom: 3px !important; }
+            .print-gap-small { gap: 8px !important; }
+            .print-p-small { padding: 8px !important; }
+        }
+    </style>
+</head>
+<body class="text-gray-800 antialiased min-h-screen py-3 px-4 md:px-8">
+
+    <!-- 主容器 -->
+    <div class="max-w-4xl mx-auto glass-card rounded-3xl shadow-xl overflow-hidden">
+        
+        <!-- 頂部/標題區 -->
+        <header class="bg-white px-6 py-4 md:py-6 border-b-4 border-brand text-center relative print-py-none">
+            <!-- 裝飾背景 -->
+            <div class="absolute top-0 left-0 w-full h-full overflow-hidden opacity-10 pointer-events-none">
+                <i class="fa-solid fa-lungs absolute -right-10 -top-10 text-9xl text-brand"></i>
+                <i class="fa-solid fa-tree absolute left-5 bottom-5 text-6xl text-brand-accent"></i>
+            </div>
+
+            <!-- LOGO -->
+            <img src="安澤健康顧問%20Anzecare%20Health.png" alt="安澤健康顧問 Anzecare Health" class="h-11 md:h-13 mx-auto mb-2 relative z-10 object-contain">
+            
+            <p class="text-brand font-bold tracking-widest mb-1 text-base md:text-lg relative z-10">【安澤健康守護】</p>
+            <h1 class="text-2xl md:text-3.5xl font-black text-brand leading-tight relative z-10">
+                大口呼吸的純淨防線<br>
+                <span class="text-xl md:text-2.5xl mt-1.5 block text-gray-700 font-bold">陪你一起守護粉紅肺泡，讓體內森林<span class="gradient-text">永遠常青</span></span>
+            </h1>
+        </header>
+
+        <!-- 內容區 -->
+        <main class="p-5 md:p-8 space-y-5 print-p-small">
+
+            <!-- 我們的身體發生了什麼事？ -->
+            <section class="space-y-3">
+                <div class="flex items-center gap-3">
+                    <div class="bg-brand text-white w-9 h-9 rounded-full flex items-center justify-center text-lg shadow-md shrink-0">
+                        <i class="fa-solid fa-circle-question"></i>
+                    </div>
+                    <h2 class="text-xl md:text-2xl font-bold text-gray-800">我們的身體發生了什麼事？</h2>
+                </div>
+                
+                <p class="text-gray-700 leading-relaxed text-base md:text-lg font-medium print-text-large">
+                    下班時洗臉，是不是總能洗出一點黑灰粉塵？最近到下午，喉嚨有沒有常覺得乾癢、甚至爬樓梯都開始喘？聽力與肺功能紅字並非身體在責備你，它只是你體內珍貴的氧氣工廠正在溫柔求救。如果把肺部比喻為<strong>「數億個粉紅色小氣球組成的呼吸森林」</strong>：
+                </p>
+
+                <!-- 肺部防衛戰卡片 -->
+                <div class="grid md:grid-cols-2 gap-4 print-gap-small">
+                    <!-- 正常粉紅森林 -->
+                    <div class="bg-emerald-50/80 border-l-4 border-emerald-500 p-4 rounded-r-2xl shadow-sm print-p-small">
+                        <div class="flex items-center gap-3 mb-1.5 text-emerald-800">
+                            <i class="fa-solid fa-wind text-2xl"></i>
+                            <h3 class="text-lg font-bold">健康運轉的「粉紅氣球」</h3>
+                        </div>
+                        <p class="text-gray-700 text-sm md:text-base leading-relaxed font-medium print-text-large">
+                            正常情況下，空氣走進呼吸森林，小氣球會很有彈性地收縮與擴張，把新鮮的氧氣送進血液。然而，工業粉塵砂砂軍團會悄悄繞過鼻毛防線，直接衝進最深處。
+                        </p>
+                    </div>
+
+                    <!-- 纖維化菜瓜布 -->
+                    <div class="bg-amber-50/80 border-l-4 border-amber-500 p-4 rounded-r-2xl shadow-sm print-p-small">
+                        <div class="flex items-center gap-3 mb-1.5 text-amber-800">
+                            <i class="fa-solid fa-ban-smoking text-2xl"></i>
+                            <h3 class="text-lg font-bold">彈性變差的「硬化菜瓜布」</h3>
+                        </div>
+                        <p class="text-gray-700 text-sm md:text-base leading-relaxed font-medium print-text-large">
+                            當免疫細胞吞噬不掉金屬屑、游離二氧化矽而倒下時，會留下微小傷痕。長期慢性發炎會使柔軟的氣球逐漸硬化為<strong>「菜瓜布」</strong>（肺纖維化），讓呼吸變得極為吃力。
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 核心生活處方 -->
+            <section class="space-y-3">
+                <div class="flex items-center gap-3">
+                    <div class="bg-brand-accent text-white w-9 h-9 rounded-full flex items-center justify-center text-lg shadow-md">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <h2 class="text-xl md:text-2xl font-bold text-gray-800">核心生活處方：三個護肺小習慣，我們一起練習！</h2>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-4 print-gap-small">
+                    <!-- 口罩防護 -->
+                    <div class="bg-white p-4 rounded-2xl shadow-sm border border-gray-100 flex flex-col justify-between hover:-translate-y-0.5 transition duration-300 print-p-small">
+                        <div>
+                            <div class="bg-emerald-50 text-emerald-600 w-11 h-11 mx-auto rounded-full flex items-center justify-center text-xl mb-2">
+                                <i class="fa-solid fa-head-side-mask"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-gray-800 text-center mb-1">🛡️ 防護：粉紅氣球防彈衣</h3>
+                            <p class="text-gray-700 text-sm md:text-base leading-relaxed font-medium print-text-large">
+                                <strong>口罩戴好戴滿：</strong>在崗位上時，請把合格防塵口罩（如 N95 / R95）拉好。壓緊鼻樑鐵條，確保邊緣服貼，將 <strong>$95\%\text{ 以上}$</strong> 的粉塵直接擋在門外！
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 清潔步驟 -->
+                    <div class="bg-white p-4 rounded-2xl shadow-sm border border-gray-100 flex flex-col justify-between hover:-translate-y-0.5 transition duration-300 print-p-small">
+                        <div>
+                            <div class="bg-blue-50 text-blue-600 w-11 h-11 mx-auto rounded-full flex items-center justify-center text-xl mb-2">
+                                <i class="fa-solid fa-soap"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-gray-800 text-center mb-1">🚿 清潔：不帶砂砂軍回家</h3>
+                            <p class="text-gray-700 text-sm md:text-base leading-relaxed font-medium print-text-large">
+                                <strong>下班大洗刷：</strong>離廠前先用風槍或刷子清理身上的粉塵，洗手洗臉後再回家。切斷殘留粉塵的補給線，能有效保護自己與最愛的家人。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 減菸減壓 -->
+                    <div class="bg-white p-4 rounded-2xl shadow-sm border border-gray-100 flex flex-col justify-between hover:-translate-y-0.5 transition duration-300 print-p-small">
+                        <div>
+                            <div class="bg-rose-50 text-rose-600 w-11 h-11 mx-auto rounded-full flex items-center justify-center text-xl mb-2">
+                                <i class="fa-solid fa-smoking-ban"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-gray-800 text-center mb-1">🚭 減菸：避免雙重搞破壞</h3>
+                            <p class="text-gray-700 text-sm md:text-base leading-relaxed font-medium print-text-large">
+                                <strong>幫氣球減壓：</strong>香菸焦油會黏住呼吸道負責掃地的纖毛，使粉塵更容易堆積。試著把<strong>每天菸量減半</strong>，就是給肺部最棒的喘息和修復機會。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 建議就醫與諮詢管道 -->
+            <section class="grid md:grid-cols-2 gap-4 pt-1 print-gap-small">
+                <!-- 建議就醫科別 -->
+                <div class="bg-gray-50 p-4 rounded-2xl border border-gray-200 flex flex-col justify-center print-p-small">
+                    <h3 class="text-base md:text-lg font-bold text-gray-800 mb-1.5 flex items-center gap-2">
+                        <i class="fa-solid fa-stethoscope text-brand"></i> 建議就醫 / 追蹤科別
+                    </h3>
+                    <p class="text-gray-600 text-xs md:text-sm mb-2 leading-tight">
+                        若肺功能呈現限制或阻塞性異常（如 $\text{FEV}_1/\text{FVC} < 70\%$），或出現慢性乾咳、活動時呼吸困難：
+                    </p>
+                    <div class="flex flex-wrap gap-1.5">
+                        <span class="bg-brand text-white px-3 py-1 rounded-full text-sm font-semibold shadow-sm">胸腔內科</span>
+                        <span class="bg-brand text-white px-3 py-1 rounded-full text-sm font-semibold shadow-sm">職業醫學科</span>
+                    </div>
+                </div>
+
+                <!-- 安心諮詢管道 -->
+                <div class="bg-brand text-white p-4 rounded-2xl shadow-lg relative overflow-hidden print-p-small">
+                    <div class="absolute -right-4 -bottom-4 opacity-10">
+                        <i class="fa-solid fa-comments text-7xl"></i>
+                    </div>
+                    <h3 class="font-bold mb-1 flex items-center gap-2 relative z-10 text-base md:text-lg">
+                        <i class="fa-solid fa-heart-circle-check"></i> 有健康的你，才有最棒的團隊
+                    </h3>
+                    <p class="text-brand-light text-sm md:text-base leading-relaxed relative z-10 font-medium print-text-large">
+                        我是您的臨場服務護理師，隨時都在。不管是想看看口罩氣密性，還是想聊聊報告上的肺功能紅字，安澤都隨時歡迎您，我們一起守護粉紅肺泡！
+                    </p>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- 頁尾/免責聲明 -->
+        <footer class="bg-gray-100 py-3 px-6 text-center border-t border-gray-200 flex flex-col items-center">
+            <!-- 頁尾 LOGO -->
+            <img src="安澤健康顧問%20Anzecare%20Health.png" alt="安澤健康顧問 Anzecare Health" class="h-8 md:h-9 mb-2 object-contain opacity-75">
+            
+            <p class="text-xs md:text-sm text-gray-600 flex items-center justify-center gap-2 font-medium">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                免責聲明：本單張僅供健康衛教參考，具體診斷、用藥與治療請遵照醫囑。
+            </p>
+            <p class="text-xs text-gray-400 mt-1">&copy; 安澤健康顧問 Anzecare Health Consulting</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
